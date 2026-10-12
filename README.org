@@ -4,6 +4,6 @@ A library for reading, writing, and representing structures from binary storage
 
 |---------+-------------------------------------------------------|
 | source  | git:https://codeberg.org/shinmera/binary-structures.git |
-| commit  | 988710b                                               |
+| commit  | 19ff73e                                               |
 | systems | binary-structures                                     |
 |---------+-------------------------------------------------------| 
